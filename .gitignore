@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Data artifacts (regenerable)
+data/*.parquet
+data/*.sqlite
+data/*.csv
+data/raw/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
