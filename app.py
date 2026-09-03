@@ -6,8 +6,10 @@ Run with:
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
+import branca.colormap as cm
 import folium
 import pandas as pd
 import plotly.express as px
@@ -15,7 +17,12 @@ import streamlit as st
 from folium.plugins import HeatMap
 from streamlit_folium import st_folium
 
+from src.neighborhoods import NAME_FIELD, UNASSIGNED
+
 DATA_PATH = Path(__file__).resolve().parent / "data" / "incidents_geo.parquet"
+NEIGHBORHOODS_PATH = (
+    Path(__file__).resolve().parent / "data" / "neighborhoods.geojson"
+)
 
 LONG_BEACH_CENTER = [33.7701, -118.1937]
 
@@ -60,6 +67,18 @@ def load_incidents(path: Path) -> pd.DataFrame:
     return _load_parquet(str(path), path.stat().st_mtime)
 
 
+@st.cache_data(show_spinner="Loading neighborhood boundaries...")
+def _load_geojson(path_str: str, mtime: float) -> dict | None:
+    del mtime  # only used to key the cache
+    return json.loads(Path(path_str).read_text())
+
+
+def load_neighborhoods(path: Path) -> dict | None:
+    if not path.exists():
+        return None
+    return _load_geojson(str(path), path.stat().st_mtime)
+
+
 def _guard_data(df: pd.DataFrame) -> None:
     if df.empty:
         st.error(
@@ -74,7 +93,22 @@ def _guard_data(df: pd.DataFrame) -> None:
 # ---------------------------------------------------------------------------
 
 
-def sidebar_filters(df: pd.DataFrame) -> dict:
+def sidebar_filters(df: pd.DataFrame, *, neighborhoods_available: bool) -> dict:
+    st.sidebar.header("View")
+    view_options = ["Point density"]
+    if neighborhoods_available:
+        view_options.append("By neighborhood")
+    view_mode = st.sidebar.radio(
+        "Heatmap style",
+        view_options,
+        help=(
+            "Point density blurs raw incident locations. By neighborhood "
+            "aggregates incidents into named neighborhood boundaries for "
+            "an easier-to-read choropleth."
+        ),
+    )
+
+    st.sidebar.divider()
     st.sidebar.header("Filters")
 
     years = sorted(df["year"].dropna().astype(int).unique().tolist())
@@ -109,11 +143,6 @@ def sidebar_filters(df: pd.DataFrame) -> dict:
         default=divisions,
     )
 
-    st.sidebar.divider()
-    st.sidebar.subheader("Heatmap tuning")
-    radius = st.sidebar.slider("Point radius (px)", 4, 40, 14)
-    blur = st.sidebar.slider("Blur (px)", 2, 40, 18)
-    min_opacity = st.sidebar.slider("Min opacity", 0.0, 1.0, 0.3, 0.05)
     only_geocoded = st.sidebar.checkbox(
         "Only show accurately geocoded incidents",
         value=True,
@@ -122,7 +151,17 @@ def sidebar_filters(df: pd.DataFrame) -> dict:
             "because the US Census geocoder could not place them."
         ),
     )
+
+    radius, blur, min_opacity = 14, 18, 0.3
+    if view_mode == "Point density":
+        st.sidebar.divider()
+        st.sidebar.subheader("Heatmap tuning")
+        radius = st.sidebar.slider("Point radius (px)", 4, 40, 14)
+        blur = st.sidebar.slider("Blur (px)", 2, 40, 18)
+        min_opacity = st.sidebar.slider("Min opacity", 0.0, 1.0, 0.3, 0.05)
+
     return {
+        "view_mode": view_mode,
         "year": year,
         "categories": selected_categories,
         "offense_categories": selected_offenses,
@@ -159,8 +198,8 @@ def apply_filters(df: pd.DataFrame, filters: dict) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 
 
-def build_heatmap(df: pd.DataFrame, filters: dict) -> folium.Map:
-    m = folium.Map(
+def _new_map() -> folium.Map:
+    return folium.Map(
         location=LONG_BEACH_CENTER,
         zoom_start=12,
         # OpenStreetMap tiles are free and require no API key. CartoDB
@@ -168,6 +207,10 @@ def build_heatmap(df: pd.DataFrame, filters: dict) -> folium.Map:
         # the map when accessed anonymously.
         tiles="OpenStreetMap",
     )
+
+
+def build_point_heatmap(df: pd.DataFrame, filters: dict) -> folium.Map:
+    m = _new_map()
 
     plot_df = df
     if filters["only_geocoded"] and "is_geocoded" in df.columns:
@@ -182,9 +225,6 @@ def build_heatmap(df: pd.DataFrame, filters: dict) -> folium.Map:
         ).add_to(m)
         return m
 
-    # Aggregate to (lat, lon) pairs so identical block-level addresses
-    # contribute weight rather than duplicate points; keeps the heatmap
-    # honest about density.
     # Aggregate identical (lat, lon) pairs to a weighted point rather than
     # emitting duplicates; keeps the heatmap honest about density and much
     # faster to render.
@@ -201,6 +241,65 @@ def build_heatmap(df: pd.DataFrame, filters: dict) -> folium.Map:
         min_opacity=filters["min_opacity"],
         max_zoom=13,
     ).add_to(m)
+
+    return m
+
+
+def build_neighborhood_choropleth(
+    df: pd.DataFrame, geojson: dict, filters: dict
+) -> folium.Map:
+    m = _new_map()
+
+    plot_df = df
+    if filters["only_geocoded"] and "is_geocoded" in df.columns:
+        plot_df = plot_df.loc[plot_df["is_geocoded"]]
+    plot_df = plot_df.loc[plot_df["neighborhood"] != UNASSIGNED]
+
+    counts = plot_df["neighborhood"].value_counts().to_dict()
+    max_count = max(counts.values()) if counts else 1
+
+    colormap = cm.LinearColormap(
+        colors=["#ffffcc", "#fd8d3c", "#800026"],
+        vmin=0,
+        vmax=max_count,
+    )
+    colormap.caption = f"Incidents in {filters['year']}"
+
+    # Embed the count directly into each feature's properties so a single
+    # GeoJson layer can drive both fill color and the hover tooltip.
+    enriched = json.loads(json.dumps(geojson))  # cheap deep copy
+    for feat in enriched["features"]:
+        name = feat["properties"].get(NAME_FIELD) or UNASSIGNED
+        feat["properties"]["incident_count"] = counts.get(name, 0)
+
+    if not counts:
+        folium.Marker(
+            LONG_BEACH_CENTER,
+            popup="No incidents match the current filters.",
+        ).add_to(m)
+        return m
+
+    folium.GeoJson(
+        enriched,
+        name="Neighborhoods",
+        style_function=lambda feat: {
+            "fillColor": colormap(feat["properties"]["incident_count"]),
+            "color": "#555555",
+            "weight": 1,
+            "fillOpacity": 0.75,
+        },
+        highlight_function=lambda feat: {
+            "weight": 3,
+            "color": "#000000",
+            "fillOpacity": 0.9,
+        },
+        tooltip=folium.GeoJsonTooltip(
+            fields=[NAME_FIELD, "incident_count"],
+            aliases=["Neighborhood", "Incidents"],
+            sticky=True,
+        ),
+    ).add_to(m)
+    colormap.add_to(m)
 
     return m
 
@@ -243,7 +342,7 @@ def render_kpis(
     col4.metric("Geocoded", f"{coverage:.1f}%")
 
 
-def render_charts(df: pd.DataFrame) -> None:
+def render_charts(df: pd.DataFrame, *, show_neighborhoods: bool = False) -> None:
     left, right = st.columns(2)
 
     with left:
@@ -323,6 +422,32 @@ def render_charts(df: pd.DataFrame) -> None:
         )
         st.plotly_chart(fig, use_container_width=True)
 
+    if show_neighborhoods:
+        st.subheader("Top neighborhoods")
+        top_n = (
+            df.loc[df["neighborhood"] != UNASSIGNED, "neighborhood"]
+            .value_counts()
+            .head(15)
+            .rename_axis("neighborhood")
+            .reset_index(name="count")
+        )
+        if top_n.empty:
+            st.info("No neighborhood-assigned incidents to summarize.")
+        else:
+            fig = px.bar(
+                top_n,
+                x="count",
+                y="neighborhood",
+                orientation="h",
+                labels={"neighborhood": "", "count": "Incidents"},
+            )
+            fig.update_layout(
+                yaxis={"categoryorder": "total ascending"},
+                margin=dict(l=0, r=0, t=10, b=0),
+                height=420,
+            )
+            st.plotly_chart(fig, use_container_width=True)
+
 
 # ---------------------------------------------------------------------------
 # Main
@@ -340,7 +465,12 @@ def main() -> None:
     df = load_incidents(DATA_PATH)
     _guard_data(df)
 
-    filters = sidebar_filters(df)
+    neighborhoods_geojson = load_neighborhoods(NEIGHBORHOODS_PATH)
+    has_neighborhoods = (
+        neighborhoods_geojson is not None and "neighborhood" in df.columns
+    )
+
+    filters = sidebar_filters(df, neighborhoods_available=has_neighborhoods)
     filtered = apply_filters(df, filters)
 
     prev_year = (filters["year"] - 1) if filters["year"] is not None else None
@@ -352,8 +482,14 @@ def main() -> None:
 
     render_kpis(filtered, prev_filtered, filters["year"])
 
-    st.subheader(f"Heatmap - {filters['year']}")
-    map_obj = build_heatmap(filtered, filters)
+    st.subheader(f"Heatmap - {filters['year']} ({filters['view_mode']})")
+    if filters["view_mode"] == "By neighborhood" and has_neighborhoods:
+        map_obj = build_neighborhood_choropleth(
+            filtered, neighborhoods_geojson, filters
+        )
+    else:
+        map_obj = build_point_heatmap(filtered, filters)
+
     st_folium(
         map_obj,
         width=None,
@@ -362,7 +498,7 @@ def main() -> None:
     )
 
     st.divider()
-    render_charts(filtered)
+    render_charts(filtered, show_neighborhoods=has_neighborhoods)
 
     with st.expander("Data preview"):
         st.dataframe(

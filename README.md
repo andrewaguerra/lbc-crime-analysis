@@ -9,11 +9,17 @@ via the free [US Census Bureau geocoder](https://geocoding.geo.census.gov/geocod
 
 - **Year selector** — cluster incidents by calendar year (2023 through the
   current year, currently ~108k rows).
-- **Heatmap** — Folium/Leaflet density map centred on Long Beach.
+- **Two heatmap styles** (toggle in the sidebar):
+  - **Point density** — Folium/Leaflet blurred density map of raw incident
+    locations.
+  - **By neighborhood** — choropleth of Long Beach's ~123 named
+    neighborhoods, colored by raw incident count. Easier to read at a
+    glance than the diffuse point heatmap; hover a neighborhood for its
+    name and count.
 - **Filters** — crime category, NIBRS offense category, and LBPD division.
 - **KPIs** — total incidents, YoY delta, top category, geocoding coverage.
 - **Secondary charts** — top 10 NIBRS offenses, monthly trend, day-of-week
-  distribution.
+  distribution, top 15 neighborhoods by incident count.
 
 ## Setup
 
@@ -27,9 +33,10 @@ pip install -r requirements.txt
 
 ## Build the dataset
 
-One-shot pipeline (fetch + geocode). First run downloads ~19 MB of CSV and
-geocodes ~11.6k unique addresses in a couple of minutes. Subsequent runs are
-incremental and take <1s.
+One-shot pipeline (fetch + geocode + neighborhood assignment). First run
+downloads ~19 MB of CSV, geocodes ~11.6k unique addresses, and fetches
+neighborhood boundaries — a couple of minutes total. Subsequent runs are
+incremental and take a few seconds.
 
 ```bash
 python -m src.pipeline
@@ -38,19 +45,22 @@ python -m src.pipeline
 Individual steps if you prefer:
 
 ```bash
-python -m src.fetch_data           # -> data/incidents.parquet
-python -m src.geocode              # -> data/incidents_geo.parquet
-python -m src.fetch_data --force   # force fresh CSV re-download
+python -m src.fetch_data                          # -> data/incidents.parquet
+python -m src.geocode                              # -> data/incidents_geo.parquet
+python -m src.neighborhoods                        # -> data/neighborhoods.geojson
+python -m src.fetch_data --force                   # force fresh CSV re-download
+python -m src.pipeline --refresh-neighborhoods     # force fresh boundary download
 ```
 
 Artifacts written under `data/`:
 
-| Path                           | Purpose                                              |
-| ------------------------------ | ---------------------------------------------------- |
-| `data/incidents_raw.csv`       | Raw export from the LBPD Opendatasoft API            |
-| `data/incidents.parquet`       | Typed frame with `year`, `month`, `day_of_week`      |
-| `data/geocode_cache.sqlite`    | Per-address geocode cache (persistent)               |
-| `data/incidents_geo.parquet`   | Incidents joined with lat/lon (input to the app)     |
+| Path                          | Purpose                                                           |
+| ----------------------------- | ------------------------------------------------------------------ |
+| `data/incidents_raw.csv`      | Raw export from the LBPD Opendatasoft API                         |
+| `data/incidents.parquet`      | Typed frame with `year`, `month`, `day_of_week`                   |
+| `data/geocode_cache.sqlite`   | Per-address geocode cache (persistent)                            |
+| `data/neighborhoods.geojson`  | Long Beach neighborhood boundary polygons (cached)                |
+| `data/incidents_geo.parquet`  | Incidents joined with lat/lon + `neighborhood` (input to the app) |
 
 ## Run the dashboard
 
@@ -76,6 +86,14 @@ Open <http://localhost:8501>.
   into duplicate buckets.
 - Data currently ranges from 2023-01-01 through the most recent day
   published by LBPD (checked at fetch time).
+- **Neighborhood boundaries** come from the City of Long Beach's official
+  ArcGIS `Neighborhoods` FeatureServer (126 polygons, ~123 distinct names).
+  The city flags this layer as outdated relative to the 2021 council
+  redistricting, but it remains the only freely available neighborhood
+  boundary source for Long Beach. Incidents are assigned to a neighborhood
+  via point-in-polygon lookup on their geocoded lat/lon (using `shapely`);
+  rows that only fell back to a division centroid are excluded from the
+  choropleth and labeled `Unassigned / Outside City`.
 
 ## Project layout
 
@@ -87,6 +105,7 @@ Open <http://localhost:8501>.
 |   |-- __init__.py
 |   |-- fetch_data.py          # LBPD Opendatasoft CSV export -> parquet
 |   |-- geocode.py             # US Census batch geocoder + SQLite cache
-|   `-- pipeline.py            # fetch + geocode orchestrator
+|   |-- neighborhoods.py       # ArcGIS neighborhood boundaries + point-in-polygon join
+|   `-- pipeline.py            # fetch + geocode + neighborhood orchestrator
 `-- data/                      # generated artifacts (gitignored)
 ```

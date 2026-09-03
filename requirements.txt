@@ -6,3 +6,4 @@ folium>=0.16
 streamlit-folium>=0.20
 plotly>=5.22
 tqdm>=4.66
+shapely>=2.0
