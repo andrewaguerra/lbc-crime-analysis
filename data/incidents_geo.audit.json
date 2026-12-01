@@ -1,0 +1,17 @@
+{
+  "input_records": 112339,
+  "unique_records": 111597,
+  "located_records": 103097,
+  "missing_locations": 8500,
+  "source_min": "2023-01-01 00:00:00+00:00",
+  "source_max": "2026-10-10 00:00:00+00:00",
+  "benchmark": "Public_AR_Current",
+  "statuses": {
+    "Match": 103097,
+    "No_Match": 4105,
+    "Unsupported_or_missing_address": 2874,
+    "Tie": 1447,
+    "Outside_study_window": 74
+  },
+  "note": "Current address-range geocoder; historical street changes require review. No fallback centroids."
+}

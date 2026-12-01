@@ -1,0 +1,17 @@
+year,field,district_sum,printed_total,difference
+2017,murder,22,22,0
+2017,manslaughter,0,0,0
+2017,rape,203,203,0
+2017,robbery,1237,1237,0
+2017,aggravated_assault,1642,1642,0
+2017,residential_burglary,1996,1996,0
+2017,commercial_burglary,769,769,0
+2017,auto_burglary,1587,1587,0
+2017,grand_theft,1227,1227,0
+2017,petty_theft,3980,3980,0
+2017,bike_theft,309,309,0
+2017,auto_theft,2708,2708,0
+2017,arson,108,108,0
+2017,part1,15788,15788,0
+2017,part2,17444,17239,205
+2017,total,33232,33027,205

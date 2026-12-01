@@ -1,0 +1,17 @@
+year,field,district_sum,printed_total,difference
+2015,murder,36,36,0
+2015,manslaughter,0,0,0
+2015,rape,179,179,0
+2015,robbery,1055,1055,0
+2015,aggravated_assault,1484,1484,0
+2015,residential_burglary,2270,2270,0
+2015,commercial_burglary,829,829,0
+2015,auto_burglary,2025,2025,0
+2015,grand_theft,1590,1590,0
+2015,petty_theft,4119,4119,0
+2015,bike_theft,690,690,0
+2015,auto_theft,2788,2788,0
+2015,arson,56,56,0
+2015,part1,17121,17121,0
+2015,part2,10242,10131,111
+2015,total,27363,27252,111

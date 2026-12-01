@@ -20,7 +20,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import fetch_data, geocode, neighborhoods
+from . import fetch_data, geocode, neighborhoods, prepare_locations
 
 
 def run(
@@ -34,7 +34,7 @@ def run(
     fetch_data.fetch(force=refetch)
 
     print("Step 2/3 - geocode addresses", file=sys.stderr)
-    output = geocode.run()
+    output = prepare_locations.run(geocode.DEFAULT_INPUT, geocode.DEFAULT_OUTPUT)
 
     print("Step 3/3 - assign neighborhoods", file=sys.stderr)
     if refresh_neighborhoods or not neighborhoods.DEFAULT_GEOJSON.exists():

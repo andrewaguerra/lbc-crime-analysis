@@ -1,0 +1,1958 @@
+  
+DOJ CJSC CRIMES Context  
+  
+1  
+(Revised June 2026)  
+  
+  
+  
+Crimes and Clearances 
+  
+  
+Data Set Overview and History  
+  
+The Department of Justice (DOJ) Criminal Justice Statistics Center (CJSC) collects information on 
+Crime and Clearances as reported by law enforcement agencies (LEA) throughout the state. The 
+data are reported as part of the Federal Bureau of Investigation’s (FBI), Uniform Crime Reporting 
+Program (UCR) and includes the number of actual offenses as well as the number of clearances 
+as per the UCR guidelines. Supplemental data are also collected on the nature of some of the 
+crime types and the value of property stolen and recovered. The information is used to provide 
+statistical data on the offenses of: criminal homicide, rape, robbery, aggravated assault, burglary, 
+larceny-theft, motor vehicle theft, and arson.  
+  
+Statutory Authority  
+  
+The CA DOJ has statutory authority to collect Crimes and Arson data pursuant to Penal Code 
+Sections 13010-13012 and 13020-13023.  
+  
+Data Characteristics and Known Limitations  
+  
+CAUTION:  
+A number of factors can influence crime counts in particular jurisdictions. The following should be 
+considered when using statistics for comparative purposes: variations in composition of 
+population; population density and size of the locality; stability of population with respect to 
+residents' mobility and commuting patterns; modes of transportation; economic conditions; 
+cultural conditions; effective strength of law enforcement agencies; policies of law enforcement 
+and other components of the criminal justice system (i.e., prosecutorial, judicial, correctional); 
+and citizen attitudes.  
+  
+The following limitations should be considered when analyzing, interpreting, and using crime and 
+clearance data:  
+  
+1. 
+A crime is an act specifically prohibited by law, or failure to perform an act specifically 
+required by law, for which punishment is prescribed (California Penal Code section 15).  
+
+  
+DOJ CJSC CRIMES Context  
+  
+2  
+(Revised June 2026)  
+  
+2. 
+The eight crime offenses collected as part of the UCR Program were chosen because of their 
+seriousness, frequency of occurrence, and likelihood of being reported to law enforcement. 
+These offenses include criminal homicide, rape, robbery, aggravated assault, burglary, 
+motor vehicle theft, larceny-theft, and arson.  
+  
+3. 
+In 2011, California law raised the lower limit of felony theft from $400 to $950. As a result, 
+the property crime category now includes all reported or "total" larceny-theft rather than 
+only those valued at over $400. The 2002 - 2010 property crime totals and crime rates have 
+been adjusted to reflect this change. Therefore, the data tables included on this website 
+may appear inconsistent with previously reported data. Larceny-theft dollar amounts are 
+estimated values of property stolen.  
+  
+4. 
+In 2013, the FBI’s Uniform Crime Reporting Program revised the definition of “forcible rape” 
+(the carnal knowledge of a female forcibly and against her will) to “rape” and is defined as 
+“penetration, no matter how slight, of the vagina or anus with any body part or object, or 
+oral penetration by a sex organ of another person, without the consent of the victim.” The 
+California DOJ implemented this definition change in January 2014, leading to an increase in 
+reported rapes. (Note: During 2014, agencies were encouraged to report using the new 
+definition, but were allowed to report under the historical definition while transitioning 
+their reporting systems. All rape data submitted in 2014 – whether collected under the 
+revised definition or the historical definition – are presented in this dataset.)  
+  
+5. 
+In 2020, the increase in the Arson value of property damage was due to the damages 
+reported in the Lightning Complex Fire that occurred in Solano County.  
+ 
+6. 
+In 2022, the increase in the industrial, manufacturing value of property damage was due to 
+the damages reported in the Home Depot fire that occurred in Santa Clara County.  
+ 
+7. 
+In 2023, the increase in the structural, other value of property damage was due to the 
+damages reported in the June San Gabriel fire in Los Angeles County. 
+ 
+8. 
+In 2023, Los Angeles Police Department reported a significant decrease in Arson crimes. The 
+reason for the decrease had not yet been received at the time of publishing. 
+  
+9. 
+If multiple crimes occur during the same event, only the most serious (based on hierarchy) is 
+counted. Arson is the exception to this rule because arson frequently occurs in conjunction 
+
+  
+DOJ CJSC CRIMES Context  
+  
+3  
+(Revised June 2026)  
+with other crimes. Therefore, it is felt that valuable information could be lost using the 
+hierarchy rule. Arson is counted along with the other most serious offense.  
+  
+10. The number of reported homicide, rape/forcible rape, and aggravated assault crimes 
+represent known victims, while for robbery, burglary, larceny-theft, motor vehicle theft, and 
+arson, the number represents known incidents.  
+  
+11. A clearance rate describes the percentage of clearances reported to the number of crimes 
+reported. A clearance rate is calculated by dividing the number of clearances by the number 
+of crimes reported. The result is multiplied by 100. For example, in 2018 there were 1,116 
+clearances for homicide crimes and 1,739 homicides reported. This equals a homicide 
+clearance rate of 64.2 percent.  
+  
+12. Beginning in 2021, larceny theft value categories are based on standardized IBR to SRS data 
+conversion which eliminates the $200-$400 category.  
+  
+In 2016, the Federal Bureau of Investigation’s (FBI) Director informed all state Statistical 
+Analysis Centers that the FBI Uniform Crime Reporting (UCR) program would be transitioning 
+to a National Incident-Based Reporting System (NIBRS)-only data collection by January 1, 
+2021. The California Department of Justice (DOJ) embarked on a five-year effort to develop 
+and implement a new state repository, the California Incident-Based Reporting System 
+(CIBRS), to house the new FBI statistical reporting format. The CIBRS repository is a 
+combination of the federal NIBRS requirements with additional California-specific data 
+elements. California DOJ began collecting data in CIBRS in 2021. However, not all California 
+LEAs have transitioned. 
+ 
+The data, starting in 2021, are a combination of both the summary (SRS) and incident-based 
+reporting (IBR) formats. There is an established method for converting IBR data into SRS 
+data for comparison and trending purposes. In order to present the most comprehensive 
+and complete picture of crime, the SRS and IBR data were combined and are presented in 
+the summary format. 
+  
+14.   Definitional differences exist between summary and IBR reporting.  
+ 
+- Prior to 2025, definitional differences existed for the reporting of rape between 
+summary and IBR reporting. In 2013, the FBI changed the crime of “forcible rape” to 
+“rape” for the summary data collection which was implemented in 2014. The definition 
+was expanded to include both male and female victims and reflect the various forms of 
+sexual penetration understood to be rape. The IBR collection historically included built-in 
+
+  
+DOJ CJSC CRIMES Context  
+  
+4  
+(Revised June 2026)  
+validations that prohibited the reporting of rape offenses where the victim and 
+offenders’ sex were the same.   
+ 
+Summary and IBR number breakdowns for total rapes since the inclusion of IBR reporting 
+are as follows for the crimes data: 
+ 
+ 
+ 
+ 
+15.   After DOJ issued its 2023 annual reports, Oakland Police Department identified some 
+reporting inaccuracies in its 2023 statistical data. Oakland Police Department subsequently 
+submitted revised data to DOJ, which has been applied to all affected 2023 tables and data 
+files. As of July 1, 2025, Oakland Police Department 2023 data has been updated in this 
+downloadable data set.  However, Oakland Police Department 2023 data that was previously 
+downloaded will not reflect these updates.  As a result, caution should be used when 
+comparing any previously downloaded data sets with the updated Oakland Police 
+Department 2023 data available here.  
+ 
+ 
+ 
+ 
+ Definitions of Crimes and Clearances Terms  
+  
+Adult – a person 18 years of age or older (UCR definition).  
+  
+Aggravated Assault – an unlawful attack by one person upon another for the purpose of 
+inflicting severe or aggravated bodily injury. This type of assault usually is accompanied by the 
+use of a weapon or by means likely to produce death or great bodily harm (UCR definition).  
+  
+Arson – any willful or malicious burning or attempt to burn, with or without intent to defraud, a 
+dwelling house, public building, motor vehicle or aircraft, personal property of another, etc. (UCR 
+definition).  
+  
+
+  
+DOJ CJSC CRIMES Context  
+  
+5  
+(Revised June 2026)  
+Burglary – the unlawful entry of a structure to commit a felony or a theft. Attempted burglary is 
+included (UCR definition).  
+  
+Cleared by Arrest – an offense is considered cleared when at least one person involved in 
+the commission of the offense has been (1) arrested, (2) charged, and (3) turned over to the 
+court for prosecution (UCR definition).  
+  
+Cleared by Exceptional Means – a clearance in which some element beyond law enforcement 
+control prevents filing of formal charges against the offender. Agencies can clear an offense 
+exceptionally if they can answer all of the following in the affirmative. (1) Has the investigation 
+definitely established the identity of the offender? (2) Is there enough information to support an 
+arrest, charge, and turning over to the court for prosecution? (3) Is the exact location of the 
+offender known so that the subject could be taken into custody now? (4) Is there some reason 
+outside law enforcement control that precludes arresting, charging, and prosecuting the 
+offender (for example, suicide, deathbed confession, double murder, etc.)? (UCR definition)  
+  
+Forcible Rape (OLD DEFINITION PRIOR TO 2014-please reference Data Characteristics section 
+above for more information) – the carnal knowledge of a female forcible and against her will. 
+Carnal knowledge is defined as the act of a man having sexual bodily connections with a woman; 
+sexual intercourse. The slightest penetration of the sexual organ of the female (vagina) by the 
+sexual organ of the male (penis) (UCR definition).  
+  
+Hierarchy Rule – when more than one Part I offense is classified, the law enforcement agency 
+must locate the offense that is the highest on the hierarchy list and score that offense and no 
+other offense in the multiple-offense situation. There is a significance to the order in which the 
+Part I offenses are presented, with murder being the highest in the hierarchy and arson being 
+the lowest. The offenses of justifiable homicide, motor vehicle theft, and arson are exceptions to 
+the Hierarchy Rule (UCR definition).  
+  
+Homicide – the willful (non-negligent) killing of one human being by another. Murder and non- 
+negligent manslaughter are included (UCR definition).  
+Jurisdiction – the territory, subject matter, or person over which lawful authority may be 
+exercised.  
+  
+Juvenile – a person under the age of 18 (UCR definition).  
+  
+Larceny-Theft – the unlawful taking, carrying, leading, or riding away of property from the 
+possession or constructive possession of another. Attempted larcenies are included. 
+Embezzlement, confidence games, forgery, check fraud, etc., are excluded (UCR definition).  
+
+  
+DOJ CJSC CRIMES Context  
+  
+6  
+(Revised June 2026)  
+  
+Motor Vehicle Theft – the theft or attempted theft of a motor vehicle. A motor vehicle is self- 
+propelled and runs on land surface and not on rails. Motorboats, construction equipment, 
+airplanes, and farming equipment are specifically excluded from this category (UCR definition).  
+  
+Not Aggravated Simple Assault – assaults and attempted assaults where no weapon is used and 
+which do not result in serious or aggravated injury to the victim (UCR definition).  
+  
+Property Crimes – crimes against property. This category includes burglary, motor vehicle theft, 
+and larceny-theft.  
+  
+Rape (CURRENT DEFINITION) – penetration, no matter how slight, of the vagina or anus with any 
+body part or object, or oral penetration by a sex organ of another person, without the consent of 
+the victim (UCR definition, revised 2013, implemented 2014).  
+  
+Robbery – the taking or attempting to take anything of value from the care, custody, or control 
+of a person or persons by force or threat of force or violence and/or by putting the victim in fear 
+(UCR definition).  
+  
+Summary Data System – a data collection method based on the sum of the number of events or 
+counts that occur in a specified period of time (e.g., Crime and Clearance file)  
+  
+Uniform Crime Reporting (UCR) – a federal reporting system that provides crime data 
+based on summary statistics submitted by law enforcement agencies throughout the 
+nation. The DOJ administers and forwards the data for California to the federal program.  
+  
+Violent Crimes – crimes committed against people. This category includes homicide, rape, 
+robbery, and aggravated assault.  
+ 
+ 
+Data Elements and Values Defined  
+  
+  Crimes data - Summary file 
+ 
+Cell  
+Location  
+Data Element  
+Description/Definition  
+Value  
+ 
+ 
+A  
+Year  
+The Year the data was reported for  
+Four 
+digit 
+numeric 
+Year (YYYY)  
+
+  
+DOJ CJSC CRIMES Context  
+  
+7  
+(Revised June 2026)  
+B  
+County  
+County of reporting agency  
+Alpha;  
+California  
+County names  
+C  
+NCICCode  
+Reporting Agency Name  
+Alpha  
+D  
+Violent_sum  
+Number of Violent Crimes  
+Violent crime is the sum of homicide, rape,  
+robbery, and aggravated assault  
+Numeric count  
+E  
+Homicide_sum  
+Number of Homicides  
+Numeric count  
+F  
+ForRape_sum  
+Number of Rapes  
+(‘Forcible Rape’ prior to 2014)  
+Numeric count  
+G  
+Robbery_sum  
+Number of Robberies  
+Numeric count  
+H  
+AggAssault_sum  
+Number of Aggravated Assaults  
+Numeric count  
+I  
+Property_sum  
+Number of Property Crimes  
+Property crime is the sum of burglary, motor 
+vehicle theft, and larceny-theft  
+Numeric count  
+J  
+Burglary_sum  
+Number of Burglaries  
+Numeric count  
+K  
+VehicleTheft_sum  
+Number of Motor Vehicle Thefts  
+Numeric count  
+L  
+LTtotal_sum  
+Number of Larceny-Thefts  
+Numeric count  
+M  
+ViolentClr_sum  
+Number of Violent Crimes Cleared 
+Violent crimes cleared is the sum of 
+homicide, rape, robbery, and aggravated 
+assault clearances  
+Numeric count  
+N  
+HomicideClr_sum  
+Number of Homicides Cleared  
+Numeric count  
+O  
+ForRapeClr_sum  
+Number of Rapes Cleared  
+(‘Forcible Rape’ prior to 2014)  
+Numeric count  
+P  
+RobberyClr_sum  
+Number of Robberies Cleared  
+Numeric count  
+Q  
+AggAssaultClr_sum  
+Number of Aggravated Assaults Cleared  
+Numeric count  
+R  
+PropertyClr_sum  
+Number of Property Crimes Cleared 
+Property crimes cleared is the sum of 
+burglary, motor vehicle theft, and larceny- 
+theft clearances  
+Numeric count  
+
+  
+DOJ CJSC CRIMES Context  
+  
+8  
+(Revised June 2026)  
+S  
+BurglaryClr_sum  
+Number of Burglaries Cleared  
+Numeric count  
+T  
+VehicleTheftClr_sum  Number of Motor Vehicle Thefts Cleared  
+Numeric count  
+U  
+LTtotalClr_sum  
+Number of Larceny-Thefts Cleared  
+Numeric count  
+V  
+TotalStructural_sum  Arson: Number of Structural Properties  
+Numeric count  
+W  
+TotalMobile_sum  
+Arson: Number of Mobile Properties  
+Numeric count  
+X  
+TotalOther_sum  
+Arson: Number of Other Properties  
+Numeric count  
+Y  
+GrandTotal_sum  
+Number of Arsons  
+Numeric count  
+Z  
+GrandTotClr_sum  
+Number of Arsons Cleared  
+Numeric count  
+AA  
+RAPact_sum  
+Rape by Force - Actual Offenses  
+Numeric count  
+AB  
+ARAPact_sum  
+Attempted Rape - Actual Offenses  
+Numeric count  
+AC  
+FROBact_sum  
+Robbery: Firearm - Actual offenses  
+Numeric count  
+AD  
+KROBact_sum  
+Robbery: Knife or Cutting Instrument - 
+Actual offenses  
+Numeric count  
+AE  
+OROBact_sum  
+Robbery: Other Weapon - Actual offenses  
+Numeric count  
+AF  
+SROBact_sum  
+Robbery: Strong-Arm - Actual offenses  
+Numeric count  
+AG  
+HROBnao_sum  
+Robbery: Highway - Actual offenses  
+Numeric count  
+AH  
+CHROBnao_sum  
+Robbery: Commercial House - Actual 
+offenses  
+Numeric count  
+AI  
+GROBnao_sum  
+Robbery: Gas Station - Actual offenses  
+Numeric count  
+AJ  
+CROBnao_sum  
+Robbery: Convenience Store - Actual 
+offenses  
+Numeric count  
+AK  
+RROBnao_sum  
+Robbery: Residence - Actual offenses  
+Numeric count  
+AL  
+BROBnao_sum  
+Robbery: Bank - Actual offenses  
+Numeric count  
+AM  
+MROBnao_sum  
+Robbery: Miscellaneous - Actual offenses  
+Numeric count  
+AN  
+FASSact_sum  
+Assault: Firearm - Actual offenses  
+Numeric count  
+AO  
+KASSact_sum  
+Assault: Knife or Cutting Instrument - Actual 
+offenses  
+Numeric count  
+
+  
+DOJ CJSC CRIMES Context  
+  
+9  
+(Revised June 2026)  
+AP  
+OASSact_sum  
+Assault: Other Weapon - Actual offenses  
+Numeric count  
+AQ  
+HASSact_sum  
+Assault: Hands, Fist, Feet - Actual offenses  
+Numeric count  
+AR  
+FEBURact_Sum  
+Burglary: Forcible Entry - Actual offenses  
+Numeric count  
+AS  
+UBURact_sum  
+Burglary: No Force - Actual offenses  
+Numeric count  
+AT  
+RESDBUR_sum  
+Burglary: Residence - Actual offenses  
+Numeric count  
+AU  
+RNBURnao_sum  
+Burglary: Residence Night - Actual offenses  Numeric count  
+AV  
+RDBURnao_sum  
+Burglary: Residence Day - Actual offenses  
+Numeric count  
+AW  
+RUBURnao_sum  
+Burglary: Residence Unknown - Actual 
+offenses  
+Numeric count  
+AX  
+NRESBUR_sum  
+Burglary: Non-Residence - Actual offenses  
+Numeric count  
+AY  
+NNBURnao_sum  
+Burglary: Non-Residence Night - Actual 
+offenses  
+Numeric count  
+AZ  
+NDBURnao_sum  
+Burglary: Non-Residence Day - Actual 
+offenses  
+Numeric count  
+BA  
+NUBURnao_sum  
+Burglary: Non-Residence Unknown - Actual 
+offenses  
+Numeric count  
+BB  
+MVTact_sum  
+Automobiles Theft – Autos - Actual 
+offenses  
+Numeric count  
+BC  
+TMVTact_sum  
+Automobiles Theft: Trucks - Actual 
+offenses  
+Numeric count  
+BD  
+OMVTact_sum  
+Automobiles Theft: Other - Actual offenses  Numeric count  
+BE  
+PPLARnao_sum  
+Larceny: Pocket-Picking - Actual offenses  
+Numeric count  
+BF  
+PSLARnao_sum  
+Larceny: Purse-Snatching - Actual offenses  Numeric count  
+BG  
+SLLARnao_sum  
+Larceny: Shoplifting - Actual offenses  
+Numeric count  
+BH  
+MVLARnao_sum  
+Larceny: From Motor Vehicle - Actual 
+offenses  
+Numeric count  
+BI  
+MVPLARnao_sum  
+Larceny: Motor Vehicle Accessories - Actual 
+offenses  
+Numeric count  
+BJ  
+BILARnao_sum  
+Larceny: Bicycles - Actual offenses  
+Numeric count  
+
+  
+DOJ CJSC CRIMES Context  
+  
+10  
+(Revised June 2026)  
+BK  
+FBLARnao_sum  
+Larceny: From Building - Actual offenses  
+Numeric count  
+BL  
+COMLARnao_sum  
+Larceny: Coin Operated Machines - Actual 
+offenses  
+Numeric count  
+BM  
+AOLARnao_sum  
+Larceny: All Others - Actual offenses  
+Numeric count  
+BN  
+LT400nao_sum  
+Larceny-Theft: Over $400 - Actual offenses 
+(1985-2020)  
+Numeric count  
+BO  
+LT200400nao_sum  
+Larceny-Theft: $200 to $400 - Actual 
+offenses (1985-2020)  
+Numeric count  
+BP  
+LT200nao_sum  
+Larceny-Theft: Over $200 – Actual offenses 
+(2021-)  
+Numeric count  
+BQ  
+LT50200nao_sum  
+Larceny-Theft: $50 to $199 - Actual 
+offenses  
+Numeric count  
+BR  
+LT50nao_sum  
+Larceny-Theft: Under $50 - Actual offenses  Numeric count  
+  
+ 
+Data Elements and Values Defined  
+  
+  Crimes data – Monthly file 
+ 
+Cell  
+Location  
+Data Element  
+Description/Definition  
+Value  
+A  
+Year  
+The Year the data was reported for  
+Four 
+digit 
+numeric 
+Year (YYYY)  
+B  
+County  
+County of reporting agency  
+Alpha;  
+California  
+County names  
+C  
+NCICCode  
+Reporting Agency Name  
+Alpha  
+D 
+Month 
+The Month the data was reported for 
+One to two digit 
+numeric Month 
+(MM) 
+E 
+Violent_sum  
+Number of Violent Crimes  
+Violent crime is the sum of homicide, rape,  
+robbery, and aggravated assault  
+Numeric count  
+
+  
+DOJ CJSC CRIMES Context  
+  
+11  
+(Revised June 2026)  
+F  
+Homicide_sum  
+Number of Homicides  
+Numeric count  
+G 
+ForRape_sum  
+Number of Rapes  
+(‘Forcible Rape’ prior to 2014)  
+Numeric count  
+H  
+Robbery_sum  
+Number of Robberies  
+Numeric count  
+I  
+AggAssault_sum  
+Number of Aggravated Assaults  
+Numeric count  
+J  
+Property_sum  
+Number of Property Crimes  
+Property crime is the sum of burglary, motor 
+vehicle theft, and larceny-theft  
+Numeric count  
+K  
+Burglary_sum  
+Number of Burglaries  
+Numeric count  
+L  
+VehicleTheft_sum  
+Number of Motor Vehicle Thefts  
+Numeric count  
+M  
+LTtotal_sum  
+Number of Larceny-Thefts  
+Numeric count  
+N  
+ViolentClr_sum  
+Number of Violent Crimes Cleared 
+Violent crimes cleared is the sum of 
+homicide, rape, robbery, and aggravated 
+assault clearances  
+Numeric count  
+O  
+HomicideClr_sum  
+Number of Homicides Cleared  
+Numeric count  
+P  
+ForRapeClr_sum  
+Number of Rapes Cleared  
+(‘Forcible Rape’ prior to 2014)  
+Numeric count  
+Q  
+RobberyClr_sum  
+Number of Robberies Cleared  
+Numeric count  
+R  
+AggAssaultClr_sum  
+Number of Aggravated Assaults Cleared  
+Numeric count  
+S  
+PropertyClr_sum  
+Number of Property Crimes Cleared 
+Property crimes cleared is the sum of 
+burglary, motor vehicle theft, and larceny- 
+theft clearances  
+Numeric count  
+T  
+BurglaryClr_sum  
+Number of Burglaries Cleared  
+Numeric count  
+U  
+VehicleTheftClr_sum  Number of Motor Vehicle Thefts Cleared  
+Numeric count  
+V  
+LTtotalClr_sum  
+Number of Larceny-Thefts Cleared  
+Numeric count  
+W  
+TotalStructural_sum  Arson: Number of Structural Properties  
+Numeric count  
+X  
+TotalMobile_sum  
+Arson: Number of Mobile Properties  
+Numeric count  
+
+  
+DOJ CJSC CRIMES Context  
+  
+12  
+(Revised June 2026)  
+Y  
+TotalOther_sum  
+Arson: Number of Other Properties  
+Numeric count  
+Z  
+GrandTotal_sum  
+Number of Arsons  
+Numeric count  
+AA  
+GrandTotClr_sum  
+Number of Arsons Cleared  
+Numeric count  
+AB  
+RAPact_sum  
+Rape by Force - Actual Offenses  
+Numeric count  
+AC  
+ARAPact_sum  
+Attempted Rape - Actual Offenses  
+Numeric count  
+AD  
+FROBact_sum  
+Robbery: Firearm - Actual offenses  
+Numeric count  
+AE  
+KROBact_sum  
+Robbery: Knife or Cutting Instrument - 
+Actual offenses  
+Numeric count  
+AF  
+OROBact_sum  
+Robbery: Other Weapon - Actual offenses  
+Numeric count  
+AG  
+SROBact_sum  
+Robbery: Strong-Arm - Actual offenses  
+Numeric count  
+AH  
+HROBnao_sum  
+Robbery: Highway - Actual offenses  
+Numeric count  
+AI  
+CHROBnao_sum  
+Robbery: Commercial House - Actual 
+offenses  
+Numeric count  
+AJ  
+GROBnao_sum  
+Robbery: Gas Station - Actual offenses  
+Numeric count  
+AK  
+CROBnao_sum  
+Robbery: Convenience Store - Actual 
+offenses  
+Numeric count  
+AL  
+RROBnao_sum  
+Robbery: Residence - Actual offenses  
+Numeric count  
+AM  
+BROBnao_sum  
+Robbery: Bank - Actual offenses  
+Numeric count  
+AN  
+MROBnao_sum  
+Robbery: Miscellaneous - Actual offenses  
+Numeric count  
+AO  
+FASSact_sum  
+Assault: Firearm - Actual offenses  
+Numeric count  
+AP  
+KASSact_sum  
+Assault: Knife or Cutting Instrument - Actual 
+offenses  
+Numeric count  
+AQ  
+OASSact_sum  
+Assault: Other Weapon - Actual offenses  
+Numeric count  
+AR  
+HASSact_sum  
+Assault: Hands, Fist, Feet - Actual offenses  
+Numeric count  
+AS  
+FEBURact_Sum  
+Burglary: Forcible Entry - Actual offenses  
+Numeric count  
+AT  
+UBURact_sum  
+Burglary: No Force - Actual offenses  
+Numeric count  
+AU  
+RESDBUR_sum  
+Burglary: Residence - Actual offenses  
+Numeric count  
+
+  
+DOJ CJSC CRIMES Context  
+  
+13  
+(Revised June 2026)  
+AV  
+RNBURnao_sum  
+Burglary: Residence Night - Actual offenses  Numeric count  
+AW  
+RDBURnao_sum  
+Burglary: Residence Day - Actual offenses  
+Numeric count  
+AX  
+RUBURnao_sum  
+Burglary: Residence Unknown - Actual 
+offenses  
+Numeric count  
+AY  
+NRESBUR_sum  
+Burglary: Non-Residence - Actual offenses  
+Numeric count  
+AZ  
+NNBURnao_sum  
+Burglary: Non-Residence Night - Actual 
+offenses  
+Numeric count  
+BA  
+NDBURnao_sum  
+Burglary: Non-Residence Day - Actual 
+offenses  
+Numeric count  
+BB  
+NUBURnao_sum  
+Burglary: Non-Residence Unknown - Actual 
+offenses  
+Numeric count  
+BC  
+MVTact_sum  
+Automobiles Theft – Autos - Actual 
+offenses  
+Numeric count  
+BD  
+TMVTact_sum  
+Automobiles Theft: Trucks - Actual 
+offenses  
+Numeric count  
+BE  
+OMVTact_sum  
+Automobiles Theft: Other - Actual offenses  Numeric count  
+BF  
+PPLARnao_sum  
+Larceny: Pocket-Picking - Actual offenses  
+Numeric count  
+BG  
+PSLARnao_sum  
+Larceny: Purse-Snatching - Actual offenses  Numeric count  
+BH  
+SLLARnao_sum  
+Larceny: Shoplifting - Actual offenses  
+Numeric count  
+BI  
+MVLARnao_sum  
+Larceny: From Motor Vehicle - Actual 
+offenses  
+Numeric count  
+BJ  
+MVPLARnao_sum  
+Larceny: Motor Vehicle Accessories - Actual 
+offenses  
+Numeric count  
+BK  
+BILARnao_sum  
+Larceny: Bicycles - Actual offenses  
+Numeric count  
+BL  
+FBLARnao_sum  
+Larceny: From Building - Actual offenses  
+Numeric count  
+BM  
+COMLARnao_sum  
+Larceny: Coin Operated Machines - Actual 
+offenses  
+Numeric count  
+BN  
+AOLARnao_sum  
+Larceny: All Others - Actual offenses  
+Numeric count  
+BO  
+LT400nao_sum  
+Larceny-Theft: Over $400 - Actual offenses 
+(1985-2020)  
+Numeric count  
+
+  
+DOJ CJSC CRIMES Context  
+  
+14  
+(Revised June 2026)  
+BP  
+LT200400nao_sum  
+Larceny-Theft: $200 to $400 - Actual 
+offenses (1985-2020)  
+Numeric count  
+BQ  
+LT200nao_sum  
+Larceny-Theft: Over $200 – Actual offenses 
+(2021-)  
+Numeric count  
+BR  
+LT50200nao_sum  
+Larceny-Theft: $50 to $199 - Actual 
+offenses  
+Numeric count  
+BS  
+LT50nao_sum  
+Larceny-Theft: Under $50 - Actual offenses  Numeric count  
+  
+ 
+ 
+ 
+ 
+Agency-Specific Data Characteristics and Limitations  
+  
+2025 
+• Gridley-Biggs Police Department (located in Butte County) began reporting in July. 
+• Fresno County Sheriff’s Department (located in Fresno County) did not report all data for 
+January. 
+• Huron Police Department (located in Fresno County) did not report for October through 
+November. 
+• Arvin Police Department (located in Kern County) did not report for January through 
+December. 
+• Los Angeles Port Police Department (located in Los Angeles County) began reporting in 
+June. 
+• Palomar College Police Department (located in San Diego County) began reporting in July. 
+• San Diego County Sheriff’s Department (located in San Diego County) did not report all 
+data for January through June. 
+• 
+Cal Maritime (located in Solano County) changed its name to Cal Poly Solano. They merged 
+with Cal Poly San Luis Obispo but will continue to report separately. 
+• 
+After DOJ issued its 2023 annual reports, Oakland Police Department identified some 
+reporting inaccuracies in its 2023 statistical data. Oakland Police Department subsequently 
+submitted revised data to DOJ, which has been applied to all affected 2023 tables and data 
+files. As of July 1, 2025, Oakland Police Department 2023 data has been updated in this 
+downloadable data set.  However, Oakland Police Department 2023 data that was 
+previously downloaded will not reflect these updates.  As a result, caution should be used 
+when comparing any previously downloaded data sets with the updated Oakland Police 
+Department 2023 data available here. 
+
+  
+DOJ CJSC CRIMES Context  
+  
+15  
+(Revised June 2026)  
+ 
+2024 
+• 
+Arvin Police Department (located in Kern County) did not report for January through December. 
+• 
+Wasco Police Department (located in Kern County) began reporting in June. 
+• 
+Downey Police Department (located in Los Angeles County) did not report for January through 
+December. 
+• 
+Brawley Police Department (located in Orange County) did not report all data for January. 
+• 
+Plumas County Sheriff’s Department (located in Plumas County) did not report all data for January 
+through December. 
+• 
+San Diego County Sheriff’s Department (located in San Diego County) did not report all data for 
+November through December. 
+• 
+Lodi Police Department (located in San Joaquin County) did not report for January through July. 
+• 
+Redding Police Department (located in Shasta County) did not report all data for December. 
+• 
+After DOJ issued its 2023 annual reports, Oakland Police Department identified some 
+reporting inaccuracies in its 2023 statistical data. Oakland Police Department 
+subsequently submitted revised data to DOJ, which has been applied to all affected 2023 
+tables and data files. As of July 1, 2025, Oakland Police Department 2023 data has been 
+updated in this downloadable data set.  However, Oakland Police Department 2023 data 
+that was previously downloaded will not reflect these updates.  As a result, caution 
+should be used when comparing any previously downloaded data sets with the updated 
+Oakland Police Department 2023 data available here. 
+ 
+2023 
+• 
+Cal Fire – Butte (located in Butte county) began reporting in January. 
+• 
+Cal Fire – Tuolumne-Calaveras (located in Calaveras County) began reporting in May. 
+• 
+Brawley Police Department (located in Imperial County) did not report December. 
+• 
+Calipatria Police Department (located in Imperial County) did not report January through 
+December. 
+• 
+Imperial Police Department (located in Imperial County) did not report all data for January 
+through December. 
+• 
+Westmorland Police Department (located in Imperial County) did not report January through 
+December. 
+• 
+Arvin Police Department (located in Kern County) did not report January through December. 
+• 
+Lakeport Police Department (located in Lake County) did not report February through December. 
+• 
+Cal Fire Lassen-Modoc (located in Lassen County) began reporting in September. 
+• 
+Montebello Police Department (located in Los Angeles County) did not report November through 
+December. 
+• 
+Santa Monica College Police Department (located in Los Angeles County) began reporting April. 
+• 
+Cal Fire – Madera-Mariposa-Merced (located in Mariposa County) began reporting in May. 
+• 
+Cal Fire – Mendocino (located in Mendocino County) began reporting in January. 
+• 
+Mendocino County Sheriff’s Department (located in Mendocino County) did not report January 
+through December. 
+
+  
+DOJ CJSC CRIMES Context  
+  
+16  
+(Revised June 2026)  
+• 
+Willits Police Department (located in Mendocino County) did not report all data for January 
+through December. 
+• 
+Cal Fire – San Benito-Monterey (located in Monterey County) began reporting in January. 
+• 
+Napa Investigations (located in Napa County) began reporting in January. 
+• 
+Costa Mesa Police Department (located in Orange County) did not report March, June, August 
+and October. 
+• 
+Garden Grove Police Department (located in Orange County) did not report all data for 
+September through December. 
+• 
+Orange Police Department (located in Orange County) did not report all data for January through 
+December. 
+• 
+Cal Fire – Nevada-Yuba-Placer (located in Placer County) began reporting in January. 
+• 
+Cal Fire – Riverside (located in Riverside County) began reporting in January. 
+• 
+Cathedral City Police Department (located in Riverside County) did not report all data for January 
+through December. 
+• 
+Cal Fire – Office of State Fire Marshall (located in Sacramento County) began reporting in January. 
+• 
+Cal Fire – San Bernardino (located in San Bernardino County) began reporting in May. 
+• 
+Chaffey College Police Department (located in San Bernardino County) did not report February 
+and July. 
+• 
+San Bernardino County Sheriff’s Department (located in San Bernardino County) did not report 
+February through July. 
+• 
+Cal Fire – San Diego (located in San Diego County) began reporting in June. 
+• 
+San Diego Community College Police Department (located in San Diego County) began reporting 
+in January. 
+• 
+Lodi Police Department (located in San Joaquin County) did not report January through 
+December. 
+• 
+Cal Fire – San Luis Obispo (located in San Luis Obispo County) began reporting in March. 
+• 
+Lompoc Police Department (located in Santa Barbara County) did not report all data for January 
+through December. 
+• 
+Morgan Hill Police Department (located in Santa Clara County) did not report all data for 
+November through December. 
+• 
+San Jose Police Department (located in Santa Clara County) did not report November through 
+December. 
+• 
+Cal Fire – Santa Clara (located in Santa Clara County) began reporting in January. 
+• 
+West Valley College District Police Department (located in Santa Clara County) changed 
+its name to West Valley Mission Community College Police Department.  
+• 
+Cal Fire – San Mateo-Santa Cruz (located in Santa Cruz County) began reporting in January. 
+• 
+Santa Cruz Police Department (located in Santa Cruz County) did not report all data for January 
+through December. 
+• 
+Cal Fire – Northern Region (located in Shasta County) began reporting in February. 
+• 
+Redding Police Department (located in Shasta County) did not report February through April. 
+• 
+Shasta County Sheriff’s Department (located in Shasta County) did not report January through 
+April. 
+
+  
+DOJ CJSC CRIMES Context  
+  
+17  
+(Revised June 2026)  
+• 
+Cal Fire – Siskiyou (located in Siskiyou County) began reporting in July. 
+• 
+Yreka Police Department (located in Siskiyou County) did not report March through August and 
+October. 
+• 
+Solano County Sheriff’s Department (located in Solano County) did not report February through 
+December. 
+• 
+Cal Fire – Sonoma-Lake-Napa (located in Sonoma County) began reporting in May. 
+• 
+Cal Fire – Tehama-Glenn (located in Tehama County) began reporting in February. 
+• 
+Cal Fire – Tulare (located in Tulare County) began reporting in April. 
+• 
+West Sacramento Police Department (located in Yolo County) did not report all data for January 
+through December. 
+• 
+Yuba County Sheriff’s Department (located in Yuba County) did not report all data for January 
+through December. 
+• 
+After DOJ issued its 2023 annual reports, Oakland Police Department identified some 
+reporting inaccuracies in its 2023 statistical data. Oakland Police Department 
+subsequently submitted revised data to DOJ, which has been applied to all affected 2023 
+tables and data files. As of July 1, 2025, Oakland Police Department 2023 data has been 
+updated in this downloadable data set.  However, Oakland Police Department 2023 data 
+that was previously downloaded will not reflect these updates.  As a result, caution 
+should be used when comparing any previously downloaded data sets with the updated 
+Oakland Police Department 2023 data available here. 
+ 
+2022 
+• 
+Eureka Police Department (located in Humboldt County) did not report June through July. 
+• 
+Calipatria Police Department (located in Imperial County) did not report January through 
+December. 
+• 
+Westmorland Police Department (located in Imperial County) did not report January through 
+December. 
+• 
+Arvin Police Department (located in Kern County) did not report July through December. 
+• 
+San Gabriel Police Department (located in Los Angeles County) did not report January through 
+December. 
+• 
+Alturas Police Department (located in Modoc County) did not report June. 
+• 
+Fairview Developmental Center (located in Orange County) stopped reporting in February. 
+Criminal statistics are now included in those of the Porterville Developmental Center (located 
+in Tulare County).  
+• 
+Orange Police Department did not report February. 
+• 
+Santa Ana Police Department (located in Orange County) did not report June through December, 
+except for one homicide in July. 
+• 
+Lodi Police Department (located in San Joaquin County) did not report January through 
+December. 
+• 
+Shasta County Sheriff’s Department did not report January through December. 
+• 
+Redding Police Department (located in Shasta County) did not report January through December. 
+
+  
+DOJ CJSC CRIMES Context  
+  
+18  
+(Revised June 2026)  
+• 
+Los Rios Police Department (located in Sacramento County) began reporting in November. 
+• 
+Mira Costa College Police Department (located in San Diego County) began reporting in 
+September. 
+• 
+Lathrop Police Department (located in San Joaquin County) began reporting in July. 
+ 
+2021   
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+• 
+Hanford Police Department (located in Kings County) did not report for August through 
+December.  
+• 
+Baldwin Park School Police Department (located in Los Angeles County) closed in July.  
+• 
+Montebello Police Department (located in Los Angeles County) did not report for October 
+through December.  
+• 
+Novato Police Department (located in Marin County) did not report for the year.  
+• 
+Garden Grove Police Department (located in Orange County) did not report for September 
+through December.  
+• 
+La Habra Police Department (located in Orange County) did not report for April through June.  
+• 
+Cathedral City Police Department (located in Riverside County) did not report for March through 
+December.  
+• 
+Desert Hot Springs Police Department (located in Riverside County) did not report for March 
+through December. 
+• 
+San Joaquin Delta College Police Department (located in San Joaquin County) began reporting in 
+December. 
+• 
+Anderson Police Department (located in Shasta County) did not report for the year.  
+• 
+Redding Police Department (located in Shasta County) did not report for the year.  
+• 
+Shasta County Sheriff’s did not report for February through December.  
+• 
+Corning Police Department (located in Tehama County) did not report for May through 
+December.  
+  
+2020  
+• 
+Diablo Range Parks and Recreation began reporting in January.  
+• 
+Santa Clara BART began reporting in July.  
+• 
+Sonoma and Marin Parks and Recreation merged with and began reporting under Bay Area DPR in 
+January.  
+• 
+Hollister District and Twin Cities Parks and Recreation merged with and began reporting under 
+Diablo Range DPR in January.  
+• 
+Biggs Police Department (located in Butte County) closed in July and merged reporting with Butte 
+County Sheriff’s Office.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+  
+2019  
+• 
+Clovis Unified Police Department (located in Fresno County) began reporting in February.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+19  
+(Revised June 2026)  
+• 
+Baldwin Park School Police Department (located in Los Angeles County) began reporting in June.  
+• 
+Fresno Police Department did not report for November through December.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+• 
+Santa Maria Police Department (located in Santa Barbara County) did not report for November 
+through December.  
+  
+2018  
+• 
+Kern High School District Police Department began reporting in January.  
+• 
+Chaffey College Police Department (located in San Bernardino County) began reporting in 
+January.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+• 
+Monterey Airport Police Department closed in October. Criminal statistics are now included in 
+those of Del Rey Oaks Police Department.  
+• 
+San Diego Harbor Police Department did not report for September through December.  
+• 
+Sonoma Developmental Center/Eldridge Police Department (located in Sonoma County) closed.  
+• 
+Russian River DPR changed its name to Sonoma Mendocino Coast DPR.  
+  
+2017  
+• 
+East Bay Municipal Utility District (located in Contra Costa County) merged with and began 
+reporting under East Bay Regional Park in January.  
+• 
+Mendocino Parks and Recreation merged with and began reporting under Russian River DPR in 
+January.  
+• 
+UC Hastings Police Department (located in San Francisco) merged with and began reporting under 
+UC San Francisco in January.  
+• 
+Willows Police Department (located in Glenn County) disbanded in July. Criminal statistics are 
+now included in those of the Sheriff’s Department.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+  
+2016  
+• 
+Irvine Valley College Police Department (located in Orange County) began reporting in January.  
+• 
+Mount San Jacinto Community College Police Department (located in Riverside County) began 
+reporting in January.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+• 
+Laverne Police Department (located in Los Angeles County) did not report for September through 
+December.  
+  
+2015  
+• 
+Lanterman Developmental Center (located in Los Angeles County) closed in July.  
+• 
+Richmond Police Department (located in Contra Costa County) did not report for November.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+20  
+(Revised June 2026)  
+• 
+Lompoc Police Department (located in Santa Barbara County) did not report for September 
+through December.  
+  
+2014  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+• 
+Solano Community College stopped reporting after August. Their criminal statistics are now 
+included in those of the Solano County Sheriff’s Department.  
+  
+2013  
+• 
+Orange Cove Police Department (located in Fresno County) began reporting in January.  
+• 
+Twin Cities Police Department and San Anselmo Police Department (located in Marin County) 
+merged in January and now report as Central Marin Police Authority.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+  
+2012  
+• 
+Millbrae Police Department (located in San Mateo County) disbanded in March and the City of 
+Millbrae began contracting law enforcement responsibilities with the San Mateo County Sheriff’s 
+Department. Criminal statistics for Millbrae are now included in those of the Sheriff’s 
+Department.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+  
+2011  
+• 
+Eastvale (located in Riverside County) began reporting in January.  
+• 
+Jurupa Valley (located in Riverside County) began reporting in July.  
+• 
+Half Moon Bay Police Department (located in San Mateo County) disbanded in June and the City 
+of Half Moon Bay began contracting law enforcement responsibilities with the San Mateo County 
+Sheriff’s Department. Criminal statistics for Half Moon Bay are now included in those of  
+the Sheriff’s Department.  
+• 
+Calipatria Police Department (located in Imperial County) did not report for the year.  
+• 
+Isleton Police Department (located in Sacramento County) did not report for June or July.  
+  
+2010  
+• 
+McFarland Police Department (located in Kern County) began reporting in January.  
+• 
+Shasta County Marshal’s Office began reporting in January.  
+• 
+Reedley Community College and Fresno Community College merged in January and now report 
+under State Center Community College.  
+• 
+Trinidad Police Department (located in Humboldt County) disbanded in July and the City of 
+Trinidad began contracting law enforcement responsibilities with the Humboldt County Sheriff’s 
+Department. Criminal statistics for Trinidad are now included with the Sheriff’s Department.  
+• 
+San Carlos Police Department (located in San Mateo County) disbanded in November and the City 
+of San Carlos began contracting law enforcement responsibilities with the San Mateo County 
+
+  
+DOJ CJSC CRIMES Context  
+  
+21  
+(Revised June 2026)  
+Sheriff’s Department. Criminal statistics for San Carlos are now included in those of the Sheriff’s 
+Department.  
+• 
+Holtville Police Department (located in Imperial County) did not report for the year.  
+• 
+Solano County Sheriff’s Department did not report for May through December, with the 
+exception of homicides.  
+  
+2009  
+• 
+Mendota Police Department (located in Fresno County) began reporting in September.  
+• 
+Tehachapi Police Department (located in Kern County) began reporting in January.  
+• 
+Rancho Cordova Police Department (located in Sacramento County) began reporting in January.  
+• 
+Tehachapi DPR began reporting in January.  
+• 
+Agnews Developmental Center (located in Santa Clara County) closed in July.  
+• 
+Hanford Police Department (located in Kings County) did not report for July through December.  
+• 
+Lemoore Police Department (located in Kings County) did not report for December.  
+• 
+Upland Police Department (located in San Bernardino County) did not report for June through 
+December.  
+  
+2008  
+• 
+Coalinga State Hospital (located in Fresno County) began reporting in January.  
+• 
+Menifee (located in Riverside County) began reporting in October.  
+• 
+Wildomar (located in Riverside County) began reporting in July.  
+• 
+Patton State Hospital (located in San Bernardino County) began reporting in January.  
+• 
+Blue Lake Police Department (located in Humboldt County) disbanded in July. Their criminal 
+statistics are now included in those of the Humboldt County Sheriff’s Department.  
+• 
+Lanterman Developmental Center (located in Los Angeles County) did not report for the year.  
+• 
+Grant Union School District (located in Sacramento County) merged with three other school 
+districts to become the Twin Rivers Unified School District.  
+  
+2007  
+• 
+University of California Lawrence Livermore Lab (located in Alameda County) turned over 
+management to the U.S. government and stopped reporting criminal statistics in July.  
+• 
+Lanterman Developmental Center (located in Los Angeles County) did not report for February 
+through December.  
+• 
+California State University Hayward (located in Alameda County) changed its name to California 
+State University East Bay.  
+• 
+Kings River Community College (located in Fresno County) changed its name to Reedley 
+Community College.  
+  
+2006  
+• 
+University of California Merced Police Department began reporting in January.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+22  
+(Revised June 2026)  
+• 
+Elk Grove Police Department (located in Sacramento County) began reporting in July.  
+• 
+Citrus Heights Police Department (located in Sacramento County) began reporting, however they 
+were only able to report one homicide in November.  
+• 
+Ventura Community College Police Department began reporting in January.  
+• 
+Los Alamitos Police Department (located in Orange County) did not report for November or 
+December.  
+• 
+Agnews Developmental Center (located in Santa Clara County) did not report for the year.  
+  
+  
+2005  
+• 
+In January, Los Angeles Police Department began reporting under two sub-jurisdictions: Valley 
+(San Fernando) and Non Valley. For publication purposes, the criminal statistics are combined.  
+• 
+Bay Area Rapid Transit did not report for the year.  
+• 
+California State University San Diego did not report for November or December.  
+• 
+Vallejo Police Department (located in Solano County) did not report, except for homicide 
+information, for March through December.  
+• 
+Tuolumne County Sheriff’s Department did not report for November.  
+  
+2004  
+• 
+Bay Area Rapid Transit did not report for November or December.  
+• 
+San Jacinto (located in Riverside County) did not report for January through May.  
+• 
+Agnews Developmental Center (located in Santa Clara County) did not report for the year.  
+• 
+Vallejo Police Department (located in Solano County) did not report for August, November, or 
+December.  
+• 
+San Simeon DPR closed in January. Criminal statistics are now included in those of San Luis Obispo 
+DPR.  
+  
+2003  
+• 
+Solano Community College began reporting in January.  
+• 
+Butte County Sheriff’s Department did not report for October through December.  
+• 
+Long Beach City College Police Department (located in Los Angeles County) stopped reporting 
+after July. Their criminal statistics are now included in those of the Long Beach Police Department.  
+• 
+San Jacinto (located in Riverside County) did not report for February through June.  
+• 
+Santa Maria Police Department (located in Santa Barbara County) did not report for January, 
+February, and April through September, November, or December.  
+• 
+Sonoma County Sheriff’s Department did not report for June, July, October, or December.  
+• 
+Windsor (located Sonoma County) did not report for June through November.  
+  
+2002  
+• 
+Truckee Police Department (located in Nevada County) began reporting in January.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+23  
+(Revised June 2026)  
+• 
+Goleta (located in Santa Barbara County) began reporting in February. Statistics for January were 
+reported by Santa Barbara County Sheriff’s Department.  
+• 
+California State University Stockton, a satellite campus of CSU Stanislaus, (located in San Joaquin 
+County) closed in July.  
+• 
+Berkeley Police Department (located in Alameda County) did not report for September or 
+October.  
+• 
+Butte County Sheriff’s Department did not report, except for Arson information, for May through 
+December.  
+• 
+Isleton Police Department (located in Sacramento County) did not report for October through 
+December.  
+• 
+Santa Maria Police Department (located in Santa Barbara County) did not report for October.  
+• 
+Sebastopol Police Department (located in Sonoma County) did not report for November.  
+  
+2001  
+• 
+Trinidad Police Department (located in Humboldt County) began reporting again in August. 
+Criminal statistics for January through July were included in those of the Humboldt County 
+Sheriff’s Department.  
+• 
+Long Beach City College (located in Los Angeles County) began reporting in January.  
+• 
+Mendocino Department of Parks and Recreation began reporting in August.  
+• 
+Aliso Viejo (located in Orange County) began reporting in July.  
+Grant Union School District (located in Sacramento County) began reporting in February.  
+• 
+Los Angeles City College stopped reporting in January. Their criminal statistics are now included in 
+those of the Los Angeles County Sheriff’s Department.  
+• 
+San Francisco Police Department did not report, except for homicides, for September through 
+December.  
+• 
+American River DPR changed its name to Gold Fields DPR.  
+• 
+Gold Rush DPR changed its name to Capital DPR.  
+• 
+Los Lagos DPR changed its name to Inland Empire DPR.  
+• 
+Pismo Dunes DPR changed its name to Oceano Dunes DPR.  
+• 
+Russian River/Mendocino DPR changed its name to Russian River DPR.  
+  
+2000  
+• 
+Oakley (located in Contra Costa County) began reporting in July.  
+• 
+Rancho Santa Margarita (located in Orange County) began reporting in July.  
+• 
+Riverside Community College began reporting in January.  
+• 
+California State University Channel Islands began reporting in January.  
+• 
+Orange County Marshal’s merged with Orange County Sheriff’s Department in July.  
+• 
+Hercules Police Department (located in Contra Costa County) did not report for January through 
+November.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+24  
+(Revised June 2026)  
+• 
+Richmond Police Department (located in Contra Costa County) did not report for motor vehicle 
+theft.  
+• 
+Trinidad Police Department (located in Humboldt County) did not report for January through 
+May. Criminal statistics for June through December were included in those of the Humboldt 
+County Sheriff’s Department.  
+  
+1999  
+• 
+California State University Stockton, a satellite campus of CSU Stanislaus, (located in San Joaquin 
+County) began reporting in January.  
+• 
+Cuesta College (located in San Luis Obispo County) began reporting in July.  
+• 
+Laguna Woods Police Department (located in Orange County) began reporting in July.  
+• 
+Maricopa Police Department (located in Kern County) disbanded in September. Criminal statistics 
+are now included in those of the Kern County Sheriff’s Department.  
+  
+1998  
+• 
+Cabrillo College (located in Santa Cruz County) stopped reporting in January.  
+• 
+Camarillo Developmental Center (located in Ventura County) closed in April.  
+• 
+Ukiah Police Department (located in Mendocino County) did not report for November or 
+December.  
+  
+1997  
+• 
+Fontana Unified School District (located in San Bernardino County) began reporting in January.  
+• 
+San Bernardino Unified School District began reporting in January. 
+• 
+Del Mar (located in San Diego County) began reporting in January.  
+• 
+Encinitas (located in San Diego County) began reporting in January.  
+• 
+Imperial Beach (located in San Diego County) began reporting in January.  
+• 
+Lemon Grove (located in San Diego County) began reporting in January.  
+• 
+Poway (located in San Diego County) began reporting in January.  
+• 
+San Marcos (located in San Diego County) began reporting in January.  
+• 
+Santee (located in San Diego County) began reporting in January.  
+• 
+Solana Beach (located in San Diego County) began reporting in January.  
+• 
+Vista (located in San Diego County) began reporting in January.  
+• 
+Dunsmuir (located in Siskiyou County) began reporting in January.  
+• 
+Fort Jones (located in Siskiyou County) began reporting in January.  
+• 
+Montague (located in Siskiyou County) began reporting in January.  
+• 
+Southern Pacific Railroad closed in January and merged with Union Pacific Railroad.  
+• 
+Stockton Developmental Center (located in San Joaquin County) closed in July.  
+• 
+Trinidad Police Department (located in Humboldt County) did not report for April through July.  
+• 
+Indio Police Department (located in Riverside County) did not report for November or December.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+25  
+(Revised June 2026)  
+• 
+San Bernardino Unified School District did not report for June through December.  
+• 
+Etna Police Department (located in Siskiyou County) did not report for January through June.  
+  
+1996  
+• 
+Maricopa Police Department (located in Kern County) began reporting in January.  
+• 
+Colfax Police Department (located Placer County) closed in July. Their criminal statistics are now 
+included in those of the Placer County Sheriff’s Department.  
+• 
+Dorris Police Department (located in Siskiyou County) did not report for January through 
+December. Criminal statistics were included in those of the Siskiyou County Sheriff’s Department.  
+• 
+Selma Police Department (located in Fresno County) did not report for June through December.  
+• 
+Trinidad Police Department (located in Humboldt County) did not report for the year.  
+• 
+San Mateo Police Department did not report for July through December.  
+  
+1995  
+• 
+California State Monterey Bay began reporting in January.  
+• 
+California State Police closed and merged with the California Highway Patrol in July.  
+• 
+China Lake Police Department (located in Kern County) stopped reporting in September. 
+• 
+Indio Police Department (located in Riverside County) did not report Arson information for 
+October through December.  
+• 
+Solano County Sheriff’s Department did not report for December.  
+• 
+Tulelake (located in Siskiyou County) began reporting again in January.  
+  
+1994  
+• 
+El Camino College (located in Los Angeles County) began reporting in January.  
+• 
+Ione Police Department (located in Amador County) did not report for July through December.  
+• 
+Tulelake Police Department (located in Siskiyou County) did not report for the year.  
+  
+1993  
+• 
+Los Angeles City College began reporting in January.  
+• 
+Los Angeles Transit Services Bureau began reporting in January.  
+• 
+American Canyon (located in Napa County) began reporting in July.  
+• 
+Yountville (located in Napa County) began reporting in July.  
+• 
+Murrieta Police Department (located in Riverside County) began reporting in January.  
+• 
+San Diego Harbor Police Department began reporting in January.  
+• 
+California State University San Marcos (located in San Diego) began reporting in July.  
+• 
+University of California Hastings College of Law (located in San Francisco County) began reporting 
+in January.  
+• 
+Windsor (located in Sonoma County) began reporting in January.  
+• 
+The following State Department of Parks and Recreation locations consolidated with other DPR 
+offices in January: Upper Valley, Diablo, Marshall Gold Discovery, Eel River, Clearlake, High Desert, 
+
+  
+DOJ CJSC CRIMES Context  
+  
+26  
+(Revised June 2026)  
+Big Sur, Napa, Gold Mines, Pendleton, Coast, Plumas-Eureka, Mt. San Jacinto, Salton Sea, Picacho, 
+Chino Hills, Gavilan, Mojave River, Frontera, Montane, San Francisco, Gaviota, La Purisima 
+Mission, Pajaro Coast, Cascade, Columbia.  
+• 
+San Juan Bautista Police Department (located in San Benito County) disbanded in January.  
+Criminal statistics are now included in those of the San Benito County Sheriff’s Department. 
+• 
+Coachella Police Department (located in Riverside County) did not report for April through 
+December. 
+• 
+Tulelake Police Department (located in Siskiyou County) did not report for the year.  
+  
+1992  
+• 
+Parlier Police Department (located in Fresno County) began reporting in January.  
+• 
+Avenal (located in Kings County) began reporting in January.  
+• 
+Laguna Hills (located in Orange County) began reporting in January.  
+• 
+Lake Forest (located in Orange County) began reporting in January.  
+Canyon Lake (located in Riverside County) began reporting in January.  
+San Bernardino Community College began reporting in January.  
+Chino Hills (located in San Bernardino County) began reporting in July.  
+• 
+Yucca Valley (located in San Bernardino County) began reporting in July.  
+• 
+Allen Hancock College (located in Santa Barbara County) began reporting in January.  
+• 
+Buellton (located in Santa Barbara County) began reporting in July.  
+• 
+Santa Clara Transit District (located in Santa Clara County) began reporting in January.  
+• 
+University of California Lawrence-Berkeley stopped reporting in July and consolidated reporting 
+with University of California Berkeley.  
+• 
+Merced College stopped reporting in August. Their criminal statistics are now included in those of 
+the Merced County Sheriff’s Department.  
+• 
+Dunsmuir Police Department (located in Siskiyou County) stopped reporting in January. Their 
+criminal statistics are now included in those of the Siskiyou County Sheriff’s Department.  
+• 
+Morro Bay Police Department (located in San Luis Obispo County) did not report for October and 
+December.  
+• 
+Tulelake Police Department (located in Siskiyou County) did not report for the year.  
+• 
+Madera Police Department changed their reporting procedures, which saw an increase in 
+reported crimes.  
+  
+1991  
+• 
+Kings River Community College (located in Fresno County) began reporting in January.  
+• 
+Calabasas (located in Los Angeles County) began reporting in July.  
+• 
+Malibu (located in Los Angeles County) began reporting in July.  
+• 
+Calimesa Police Department (located in Riverside County) began reporting in July.  
+• 
+Stockton Unified School District (located in San Joaquin County) began reporting in January.  
+• 
+Atascadero State Hospital (located in San Luis Obispo County) began reporting in January.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+27  
+(Revised June 2026)  
+• 
+Mendota Police Department (located in Fresno County) disbanded and became a contract with 
+Fresno County Sheriff’s Department in July. Their criminal statistics are now included in those of 
+the Sheriff’s Department.  
+• 
+McFarland Police Department (located in Kern County) did not report for June. In November, 
+they disbanded and became a contract with Kern County Sheriff’s Department. Their criminal 
+statistics are now included in those of the Sheriff’s Department.  
+• 
+Mendocino County Sheriff’s Department did not report for May through December.  
+• 
+Tulelake Police Department (located in Siskiyou County) did not report for the year.  
+  
+1990  
+• Fresno Community College began reporting in January.  
+• Laguna Niguel (located in Orange County) began reporting in January.  
+• Norco (located in Riverside County) began reporting in January.  
+Indian Wells (located in Riverside County) began reporting in January.  
+Palm Desert (located in Riverside County) began reporting in January.  
+Lake Elsinore (located in Riverside County) began reporting in January.  
+• 
+La Quinta (located in Riverside County) began reporting in January.  
+• 
+Moreno Valley (located in Riverside County) began reporting in January.  
+• 
+Temecula (located in Riverside County) began reporting in July.  
+• 
+Yucaipa (located in San Bernardino County) began reporting in April.  
+• 
+Santa Fe Railroad closed in June.  
+• 
+Maricopa Police Department (located in Kern County) stopped reporting in January. Their criminal 
+statistics are now included in those of the Taft Police Department.  
+• 
+San Francisco County Sheriff’s Department stopped reporting in January and consolidated 
+reporting with San Francisco Police Department.  
+• 
+Atascadero State Hospital (located in San Luis Obispo County) reported in April to submit a 
+homicide. No other crimes were reported for the year. They began to regularly report in January 
+1991.  
+• 
+Tulelake Police Department (located in Siskiyou County) did not report for the year.  
+  
+1989  
+• 
+Blue Lake (located in Humboldt County) began reporting in January.  
+• 
+Trinidad (located in Humboldt County) began reporting in January.  
+• 
+Diamond Bar (located in Los Angeles County) began reporting in July.  
+• 
+Hesperia (located in San Bernardino County) began reporting in January.  
+• 
+Apple Valley (located in San Bernardino County) began reporting in January.  
+• 
+Southern Pacific Railroad San Diego stopped reporting in May.  
+• 
+Dana Point (located in Orange County) began reporting in January.  
+• 
+Sonoma County Junior College began reporting in January.  
+
+  
+DOJ CJSC CRIMES Context  
+  
+28  
+(Revised June 2026)  
+• 
+California Highway Patrol Sacramento started reporting stolen vehicles for Sacramento County 
+Sheriff’s Department in October.  
+• 
+Tulelake Police Department (located in Siskiyou County) did not report for the year.  
+  
+1988  
+• 
+Pasadena Community College (located in Los Angeles County) began reporting in January.  
+• 
+Santa Clarita (located in Los Angeles County) began reporting in January.  
+• 
+Highland (located in San Bernardino County) began reporting July.  
+• 
+Twentynine Palms (located in San Bernardino County) began reporting in July.  
+• 
+Upper Valley DPR began reporting in January.  
+• 
+Yosemite Community College (located in Stanislaus County) stopped reporting in October.  
+• 
+Brea Police Department (located in Orange County) did not report for June through December.  
+• 
+Yorba Linda (located in Orange County) did not report for June through November.  
+• 
+Morgan Hill Police Department (located in Santa Clara County) did not report for September 
+through November.  
+• 
+Tulelake Police Department (located in Siskiyou County) did not report for March through 
+December.  
+• 
+Camarillo (located in Ventura County) did not report for September through December.  
+• 
+Moorpark (located in Ventura County) did not report for September through December.  
+• 
+Fillmore (located in Ventura County) did not report for September through December.  
+• 
+Ojai stations (located in Ventura County) did not report for September through December.  
+• 
+Thousand Oaks (located in Ventura County) did not report for October through December.  
+• 
+Ventura County Sheriff’s Department did not report for September through December.  
+  
+1987  
+• 
+California State Fair Police Department (located in Sacramento County) began reporting in 
+January.  
+• 
+West Sacramento Police Department (located in Yolo County) began reporting in July.  
+  
+1986  
+• 
+Orinda (located in Contra Costa County) began reporting in July.  
+• 
+West Hollywood (located in Los Angeles County) began reporting in January.  
+• 
+Mammoth Lakes Police Department (located in Mono County) began reporting in July.  
+  
+1985  
+• 
+Plymouth Police Department (located in Amador County) closed in October.  
+• 
+Los Angeles Housing Authority stopped reporting in July.  
+  
